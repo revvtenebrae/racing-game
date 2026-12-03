@@ -1,7 +1,10 @@
 # Tanjung Senja Grand Prix
 
-An original top-down racing game for the make.fun "Make the best racing game"
-bounty (best-racing-game-20261202-2000).
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/revvtenebrae/racing-game/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/revvtenebrae/racing-game/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+
+An original top-down racing game for the [make.fun "Make the best racing game" bounty](https://make.fun/bounty/best-racing-game-20261202-2000) (best-racing-game-20261202-2000).
 
 Race 5 laps around a coastal cliff circuit in Indonesia — sea on one side,
 grandstand on the start straight — against 3 AI rivals, each with its own
